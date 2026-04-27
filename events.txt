@@ -1,0 +1,12 @@
+# Shoulder Shrug Events
+# event_id  t_start  t_peak  t_end  peak_drop  intensity
+  1    0.00s    0.00s    1.00s  0.0698  strong
+  2    3.20s    4.73s    6.37s  0.0805  strong
+  3    8.97s    9.10s    9.37s  0.0587  strong
+  4   19.57s   20.27s   20.70s  0.0722  strong
+  5   23.63s   24.13s   25.27s  0.0386  medium
+  6   29.67s   30.07s   31.30s  0.0286  medium
+  7   32.33s   32.60s   32.70s  0.0412  medium
+  8   45.97s   46.10s   49.33s  0.0467  medium
+  9   52.17s   52.27s   52.27s  0.0249  subtle
+ 10   54.83s   55.40s   55.50s  0.0440  medium
